@@ -14,6 +14,7 @@ const { Option } = Select;
 const { Text, Title } = Typography;
 
 const today = moment().format('YYYY-MM-DD');
+const defaultStartDay = moment().subtract(1, 'months').format('YYYY-MM-DD');
 const api = axios.create({
 	baseURL: 'https://api.live.bilibili.com',
 	withCredentials: true,
@@ -25,7 +26,7 @@ class App extends React.Component {
 		super(props);
 		this.state = {
 			giftID: '',
-			startTime: today,
+			startTime: defaultStartDay,
 			endTime: today,
 			giftTypeList: [],
 			giftList: [],
@@ -173,7 +174,7 @@ class App extends React.Component {
 							))}
 						</Select>
 						<RangePicker
-							defaultValue={[moment(today, 'YYYY-MM-DD'), moment(today, 'YYYY-MM-DD')]}
+							defaultValue={[moment(defaultStartDay, 'YYYY-MM-DD'), moment(today, 'YYYY-MM-DD')]}
 							format="YYYY-MM-DD"
 							onChange={this.timeOnChange}
 							allowClear={false}

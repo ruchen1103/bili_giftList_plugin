@@ -1,0 +1,44 @@
+.App {
+  width: 900px;
+  min-height: 640px;
+  padding: 16px;
+  background: #f7f8fa;
+}
+
+.toolbar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.title.ant-typography {
+  margin: 0 0 4px;
+}
+
+.gift-select {
+  width: 140px;
+}
+
+.login-tip {
+  margin-bottom: 12px;
+}
+
+.ant-table-wrapper {
+  background: #ffffff;
+}
+
+@media (max-width: 920px) {
+  .App {
+    width: 100vw;
+  }
+
+  .toolbar {
+    display: block;
+  }
+
+  .toolbar .ant-space {
+    margin-top: 12px;
+  }
+}

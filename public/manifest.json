@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "B站礼物流水查询",
+  "short_name": "礼物流水",
+  "description": "在 Chrome 扩展弹窗中查询并导出 B 站直播礼物流水。",
+  "version": "1.0.0",
+  "action": {
+    "default_title": "B站礼物流水查询",
+    "default_popup": "index.html",
+    "default_icon": {
+      "16": "favicon.ico",
+      "192": "logo192.png",
+      "512": "logo512.png"
+    }
+  },
+  "icons": {
+    "16": "favicon.ico",
+    "192": "logo192.png",
+    "512": "logo512.png"
+  },
+  "host_permissions": [
+    "https://*.bilibili.com/*",
+    "https://*.bilibili.com.cn/*",
+    "https://api.live.bilibili.com/*"
+  ],
+  "permissions": []
+}
